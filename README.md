@@ -27,7 +27,7 @@
 ## Публикация
 
 - GitHub Pages: https://tml011.github.io/taskorganizer/
-- GitHub Releases: https://github.com/tml011/taskorganizer/releases/tag/v1.0
+- GitHub Releases: https://github.com/tml011/taskorganizer/releases/tag/v1.1
 
 ## Авторы
 
